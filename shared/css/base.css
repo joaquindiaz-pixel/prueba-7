@@ -1,0 +1,14 @@
+:root {
+--bg:#0d0d0d;
+--text:#fff;
+--accent:#ff3c00;
+}
+body{margin:0;font-family:Inter;background:var(--bg);color:var(--text);}
+.container{padding:60px;}
+.cards{display:grid;gap:20px;}
+.card{border:1px solid #222;padding:20px;border-radius:12px;text-decoration:none;color:#fff;}
+.card:hover{border-color:var(--accent);}
+.section{min-height:100vh;display:flex;align-items:center;padding:80px;}
+h1{font-size:48px;} h2{font-size:32px;}
+ul{line-height:1.8;}
+.progress-bar{position:fixed;top:0;height:4px;background:var(--accent);width:0%;}

@@ -1,0 +1,1 @@
+gsap.to(".progress-bar",{width:"100%",scrollTrigger:{trigger:"body",scrub:1}});
